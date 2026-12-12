@@ -1,27 +1,31 @@
 // Challenge 6 Calculator
-let num1 = 100;
-let num2 = 25;
-let operator = "";
-let sum ;
-document.getElementById("num1-el").textContent = num1;
-document.getElementById("num2-el").textContent = num2;
+let sum;
+let operator = document.getElementById("operator-el");
 function addNumbers(){
+    let num1 = Number(document.getElementById("num1-el").value);
+    let num2 = Number(document.getElementById("num2-el").value);
     sum = num1 + num2;
+    operator.textContent = " + ";
     document.getElementById("sum-el").textContent = "Sum: " + sum;
-    document.getElementById("operator-el").textContent = " + ";
 }
 function subtractNumbers(){
+    let num1 = Number(document.getElementById("num1-el").value);
+    let num2 = Number(document.getElementById("num2-el").value);
     sum = num1 - num2;
+    operator.textContent = " - ";
     document.getElementById("sum-el").textContent = "Sum: " + sum;
-    document.getElementById("operator-el").textContent = " - ";
 }
 function multiplyNumbers(){
+    let num1 = Number(document.getElementById("num1-el").value);
+    let num2 = Number(document.getElementById("num2-el").value);
     sum = num1 * num2;
+    operator.textContent = " * ";
     document.getElementById("sum-el").textContent = "Sum: " + sum;
-    document.getElementById("operator-el").textContent = " * ";
 }
 function divideNumbers(){
+    let num1 = Number(document.getElementById("num1-el").value);
+    let num2 = Number(document.getElementById("num2-el").value);
     sum = num1 / num2;
+    operator.textContent = " / ";
     document.getElementById("sum-el").textContent = "Sum: " + sum;
-    document.getElementById("operator-el").textContent = " / ";
 }
